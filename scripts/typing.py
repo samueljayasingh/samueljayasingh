@@ -36,8 +36,8 @@ for i, line in enumerate(LINES):
         f'clip-path="url(#type{i})">{escape(line)}</text>'
     )
 # the service always draws 530px; crop the unused space to keep the page short
-svg = svg.replace('height="530px"', 'height="502px" viewBox="0 0 985 502"', 1)
-svg = svg.replace('height="530px" fill', 'height="502px" fill', 1)
+svg = svg.replace('height="530px"', 'height="544px" viewBox="0 0 985 544"', 1)
+svg = svg.replace('height="530px" fill', 'height="544px" fill', 1)
 # move the card body down to make room for the typing line
 svg = re.sub(r'(<rect [^>]*rx="15"/>)', r'\1\n<g transform="translate(0,52)">', svg, count=1)
 svg = re.sub(r"</svg>\s*$", lambda _: "</g>\n" + "\n".join(parts) + "\n</svg>\n", svg)

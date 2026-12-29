@@ -58,6 +58,22 @@
           "value": "Docker, GitHub Actions, GCP, AWS, Hetzner"
         }
       ]
+    },
+    {
+      "fields": [
+        {
+          "key": "Hobbies.Software",
+          "value": "AI/ML, Models, AI Red Teaming"
+        },
+        {
+          "key": "Hobbies.Automation",
+          "value": "Automating simple stuff"
+        },
+        {
+          "key": "Hobbies.Hardware",
+          "value": "NVIDIA Isaac, ROS2, Headphones"
+        }
+      ]
     }
   ],
   "stats": {
@@ -95,6 +111,6 @@
       }
     ]
   },
-  "imageScale": 1.21,
-  "imageOffsetY": -5
+  "imageScale": 1.4,
+  "imageOffsetY": -4
 }
