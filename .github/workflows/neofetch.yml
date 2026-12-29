@@ -1,0 +1,36 @@
+name: Update Neofetch Card
+
+on:
+  schedule:
+    - cron: '30 1 * * *'
+  push:
+    branches: [main]
+    paths: [neofetch.json, scripts/typing.py, .github/workflows/neofetch.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build card
+        run: |
+          config="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_SHA}/neofetch.json"
+          curl -fsS --retry 3 -G https://neofetch-profile.vercel.app/api \
+            --data-urlencode "username=${GITHUB_REPOSITORY_OWNER}" \
+            --data-urlencode "config=${config}" \
+            --data-urlencode "theme=github-dark" -o card.svg
+          # keep the old card if the service ignored our config
+          grep -q 'Certified' card.svg
+          python3 scripts/typing.py card.svg neofetch.svg
+          rm card.svg
+      - name: Commit
+        run: |
+          git add neofetch.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Update neofetch card"
+          git pull --rebase
+          git push

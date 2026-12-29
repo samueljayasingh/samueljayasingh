@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,Monaco,monospace" width="985px" height="502px" viewBox="0 0 985 502" font-size="16px">
+<style>
+@font-face {
+  src: local('Consolas'), local('Monaco'), local('monospace');
+  font-family: 'CardFont';
+  font-display: swap;
+}
+.key { fill: #ffa657; }
+.value { fill: #a5d6ff; }
+.addColor { fill: #3fb950; }
+.delColor { fill: #f85149; }
+.cc { fill: #616e7f; }
+text, tspan { white-space: pre; }
+</style>
+<rect width="985px" height="502px" fill="#161b22" rx="15"/>
+<g transform="translate(0,52)">
+<text x="15" y="30" fill="#c9d1d9">
+<tspan x="15" y="30">           <tspan fill="#46304a">H</tspan><tspan fill="#3c2e48">8</tspan><tspan fill="#392d48">R</tspan><tspan fill="#362c47">RRRRRRRRRRRR</tspan><tspan fill="#3c2e48">8</tspan>           </tspan>
+<tspan x="15" y="50">         <tspan fill="#47314b">H</tspan><tspan fill="#362c47">RRRRRRRRRRRRRRRR</tspan><tspan fill="#3b2d48">8</tspan>           </tspan>
+<tspan x="15" y="70">        <tspan fill="#44304a">H</tspan><tspan fill="#362c47">RR</tspan><tspan fill="#392e48">8</tspan><tspan fill="#3b2f48">8</tspan><tspan fill="#362c47">RRRRRRRRRR</tspan><tspan fill="#46354a">X</tspan><tspan fill="#714e54">6</tspan><tspan fill="#45354a">X</tspan><tspan fill="#362c47">RR</tspan><tspan fill="#3c2e48">8</tspan>         </tspan>
+<tspan x="15" y="90">        <tspan fill="#3f2f49">m</tspan><tspan fill="#362c47">RR</tspan><tspan fill="#553e4e">G</tspan><tspan fill="#b27362">n</tspan><tspan fill="#a46c5f">5</tspan><tspan fill="#95625b">y</tspan><tspan fill="#8b5d59">2</tspan><tspan fill="#875a58">E</tspan><tspan fill="#855958">S</tspan><tspan fill="#865a58">S</tspan><tspan fill="#895c59">E</tspan><tspan fill="#8d5e5a">2</tspan><tspan fill="#96635c">y</tspan><tspan fill="#a86e60">Z</tspan><tspan fill="#b37462">nn</tspan><tspan fill="#7c5456">q</tspan><tspan fill="#362c47">RRR</tspan><tspan fill="#412f49">m</tspan>        </tspan>
+<tspan x="15" y="110">        <tspan fill="#46304a">H</tspan><tspan fill="#362c47">RR</tspan><tspan fill="#8e5f5a">]</tspan><tspan fill="#b37462">nnnnnnnnnnnnn</tspan><tspan fill="#b07361">n</tspan><tspan fill="#503b4d">U</tspan><tspan fill="#362c47">RR</tspan><tspan fill="#402f49">m</tspan>        </tspan>
+<tspan x="15" y="130">         <tspan fill="#372d47">R</tspan><tspan fill="#7d5556">q</tspan><tspan fill="#b37462">nn</tspan><tspan fill="#ac6f5e">o</tspan><tspan fill="#935f50">]</tspan><tspan fill="#a06757">x</tspan><tspan fill="#b37462">nnnnnn</tspan><tspan fill="#a16858">x</tspan><tspan fill="#925f50">]</tspan><tspan fill="#ab6f5d">o</tspan><tspan fill="#b37462">n</tspan><tspan fill="#aa6f60">o</tspan><tspan fill="#5c424f">p</tspan><tspan fill="#362c47">R</tspan>         </tspan>
+<tspan x="15" y="150">       <tspan fill="#985a4d">2</tspan><tspan fill="#8a544c">w</tspan><tspan fill="#8c5d5a">2</tspan><tspan fill="#b37462">nn</tspan><tspan fill="#a26959">Y</tspan><tspan fill="#301f1a">0</tspan><tspan fill="#70483d">d</tspan><tspan fill="#493028">m</tspan><tspan fill="#6a453a">V</tspan><tspan fill="#b37462">nnnn</tspan><tspan fill="#71493e">d</tspan><tspan fill="#452d26">R</tspan><tspan fill="#71493e">d</tspan><tspan fill="#31201b">0</tspan><tspan fill="#9d6656">j</tspan><tspan fill="#b37462">nn</tspan><tspan fill="#91605b">a</tspan><tspan fill="#87534c">q</tspan><tspan fill="#985a4d">2</tspan>       </tspan>
+<tspan x="15" y="170">      <tspan fill="#95594c">2</tspan><tspan fill="#92594b">E</tspan><tspan fill="#92594c">E</tspan><tspan fill="#9a665d">j</tspan><tspan fill="#a56c5f">5</tspan><tspan fill="#b27362">n</tspan><tspan fill="#b37462">nnnnnnnnnnnnnn</tspan><tspan fill="#b27362">n</tspan><tspan fill="#a56c5f">5</tspan><tspan fill="#9a665d">j</tspan><tspan fill="#935a4c">2</tspan><tspan fill="#92594b">E</tspan><tspan fill="#96594c">2</tspan>      </tspan>
+<tspan x="15" y="190">       <tspan fill="#93594b">E</tspan><tspan fill="#92594b">E</tspan><tspan fill="#9a655c">j</tspan><tspan fill="#9a665d">j</tspan><tspan fill="#9d675d">x</tspan><tspan fill="#a86e60">Z</tspan><tspan fill="#b27362">n</tspan><tspan fill="#b37462">nn</tspan><tspan fill="#b27362">n</tspan><tspan fill="#a06555">j</tspan><tspan fill="#ad6f5e">oo</tspan><tspan fill="#9f6454">j</tspan><tspan fill="#b27362">n</tspan><tspan fill="#b37462">nn</tspan><tspan fill="#b27362">n</tspan><tspan fill="#a96e60">Z</tspan><tspan fill="#9d685e">x</tspan><tspan fill="#9a665d">j</tspan><tspan fill="#9a665c">j</tspan><tspan fill="#92594b">EE</tspan>       </tspan>
+<tspan x="15" y="210">         <tspan fill="#a0655d">x</tspan><tspan fill="#9a665d">jjj</tspan><tspan fill="#9b665d">j</tspan><tspan fill="#a0695e">Y</tspan><tspan fill="#9d685e">x</tspan><tspan fill="#9a665d">j</tspan><tspan fill="#99655b">j</tspan><tspan fill="#976156">aa</tspan><tspan fill="#99655b">j</tspan><tspan fill="#9a665d">j</tspan><tspan fill="#9d685e">x</tspan><tspan fill="#a0695e">Y</tspan><tspan fill="#9b675d">x</tspan><tspan fill="#9a665d">jjj</tspan><tspan fill="#9e655d">x</tspan>         </tspan>
+<tspan x="15" y="230">          <tspan fill="#a36660">Y</tspan><tspan fill="#9a665d">jjjj</tspan><tspan fill="#92605b">a</tspan><tspan fill="#54334d">A</tspan><tspan fill="#674151">V</tspan><tspan fill="#784e55">6</tspan><tspan fill="#794e55">P</tspan><tspan fill="#684252">V</tspan><tspan fill="#52324d">K</tspan><tspan fill="#8e5d5a">2</tspan><tspan fill="#9a665d">jjjj</tspan><tspan fill="#9e665e">x</tspan>          </tspan>
+<tspan x="15" y="250">            <tspan fill="#9d665e">x</tspan><tspan fill="#9b665d">j</tspan><tspan fill="#9a665d">jj</tspan><tspan fill="#885959">S</tspan><tspan fill="#6f4753">d</tspan><tspan fill="#643f51">pp</tspan><tspan fill="#6e4753">d</tspan><tspan fill="#875859">S</tspan><tspan fill="#9a665d">jjj</tspan><tspan fill="#9d665e">x</tspan>            </tspan>
+<tspan x="15" y="270">               <tspan fill="#986156">a</tspan><tspan fill="#986358">y</tspan><tspan fill="#99645a">y</tspan><tspan fill="#99655b">jj</tspan><tspan fill="#99645a">y</tspan><tspan fill="#986359">y</tspan><tspan fill="#9b6157">y</tspan>               </tspan>
+<tspan x="15" y="290">               <tspan fill="#9d564c">2</tspan><tspan fill="#92594b">EEEEEE</tspan><tspan fill="#a1574e">]</tspan>               </tspan>
+<tspan x="15" y="310">          <tspan fill="#b83944">q</tspan><tspan fill="#c13c47">S</tspan><tspan fill="#e24553">xxx</tspan><tspan fill="#b3514e">]</tspan><tspan fill="#92594b">EEEEEE</tspan><tspan fill="#af524e">]</tspan><tspan fill="#e24553">xxx</tspan><tspan fill="#c33c48">S</tspan><tspan fill="#b83944">q</tspan>          </tspan>
+<tspan x="15" y="330">         <tspan fill="#c15761">YY</tspan><tspan fill="#c45862">Y</tspan>  <tspan fill="#e24654">x</tspan><tspan fill="#d24951">j</tspan><tspan fill="#99574c">2</tspan><tspan fill="#92594b">EEEE</tspan><tspan fill="#98584c">2</tspan><tspan fill="#cf4a51">y</tspan><tspan fill="#e24654">x</tspan>  <tspan fill="#c25861">Y</tspan><tspan fill="#c15761">YY</tspan>         </tspan>
+<tspan x="15" y="350">       <tspan fill="#e24553">x</tspan><tspan fill="#dd535f">Z</tspan><tspan fill="#bc4953">]]</tspan><tspan fill="#c14a54">a</tspan><tspan fill="#e24553">xx</tspan><tspan fill="#cf4b57">j</tspan><tspan fill="#cc404c">2</tspan><tspan fill="#d94450">y</tspan><tspan fill="#c94b51">y</tspan><tspan fill="#bd4e4f">a</tspan><tspan fill="#bc4f4f">a</tspan><tspan fill="#c84c50">y</tspan><tspan fill="#d94451">y</tspan><tspan fill="#cc404c">2</tspan><tspan fill="#d14c58">x</tspan><tspan fill="#e24553">xx</tspan><tspan fill="#c04a54">a</tspan><tspan fill="#bc4953">]]</tspan><tspan fill="#d7515c">5</tspan><tspan fill="#e24553">x</tspan>       </tspan>
+<tspan x="15" y="370">      <tspan fill="#e24553">xx</tspan><tspan fill="#e04654">x</tspan><tspan fill="#b63944">kk</tspan><tspan fill="#bd3b46">w</tspan><tspan fill="#e24553">xx</tspan><tspan fill="#d4424f">a</tspan><tspan fill="#b63944">kk</tspan><tspan fill="#ca3f4b">2</tspan><tspan fill="#e24553">xx</tspan><tspan fill="#cc404c">2</tspan><tspan fill="#b63944">kk</tspan><tspan fill="#d2424e">a</tspan><tspan fill="#e24553">xx</tspan><tspan fill="#be3b47">w</tspan><tspan fill="#b63944">kk</tspan><tspan fill="#de4553">j</tspan><tspan fill="#e24553">x</tspan><tspan fill="#e34654">x</tspan>      </tspan>
+<tspan x="15" y="390">         <tspan fill="#c25a63">55</tspan><tspan fill="#c55b64">5</tspan>   <tspan fill="#c25a63">55</tspan><tspan fill="#c45b64">5</tspan>  <tspan fill="#c65b65">Z</tspan><tspan fill="#c25a63">55</tspan>   <tspan fill="#c25a63">555</tspan>         </tspan>
+<tspan x="15" y="410">                                      </tspan>
+<tspan x="15" y="430">                                      </tspan>
+<tspan x="15" y="450">                                      </tspan>
+<tspan x="15" y="470">                                      </tspan>
+<tspan x="15" y="490">                                      </tspan>
+<tspan x="15" y="510">                                      </tspan>
+</text>
+<text x="390" y="30" fill="#c9d1d9">
+<tspan x="390" y="30">samueljayasingh@github</tspan><tspan> -—————————————————————————————————-—-</tspan>
+<tspan x="390" y="50" class="cc">. </tspan><tspan class="key">Name</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">Samuel Jayasingh, AI Engineer</tspan>
+<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Location</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">Chennai, India</tspan>
+<tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Certified</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Claude Certified Architect (CCA-F)</tspan>
+<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">5 years, 9 months, 23 days</tspan>
+<tspan x="390" y="130" class="cc">. </tspan><tspan class="key">Company</tspan>:<tspan class="cc"> ................................ </tspan><tspan class="value">Spritle Software</tspan>
+<tspan x="390" y="150" class="cc">. </tspan>
+<tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Languages</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">Python, C++, SQL, TypeScript, JavaScript</tspan>
+<tspan x="390" y="190" class="cc">. </tspan><tspan class="key">AI/ML</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">PyTorch, TensorFlow, HF, Scikit-learn</tspan>
+<tspan x="390" y="210" class="cc">. </tspan><tspan class="key">LLM</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">RAG, LoRA, GRPO, LangChain, ChromaDB</tspan>
+<tspan x="390" y="230" class="cc">. </tspan><tspan class="key">Agents</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">MCP, Claude SDK, Google ADK, Agno</tspan>
+<tspan x="390" y="250" class="cc">. </tspan><tspan class="key">Backend</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">FastAPI, Node.js, React, Next.js, Astro</tspan>
+<tspan x="390" y="270" class="cc">. </tspan><tspan class="key">Data</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">PostgreSQL, MongoDB, Redis, Airflow, MLflow</tspan>
+<tspan x="390" y="290" class="cc">. </tspan><tspan class="key">DevOps</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">Docker, GitHub Actions, GCP, AWS, Hetzner</tspan>
+<tspan x="390" y="310" class="cc">. </tspan>
+<tspan x="390" y="330">- GitHub Stats</tspan><tspan> -—————————————————————————————————————————-—-</tspan>
+<tspan x="390" y="350" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">19</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">53</tspan>
+<tspan x="390" y="370" class="cc">. </tspan><tspan class="key">Following</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">3</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">32</tspan>
+<tspan x="390" y="390" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">950</tspan> | <tspan class="key">Forks</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">7</tspan>
+</text>
+</g>
+<clipPath id="type0"><rect x="240" y="14" height="28" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;504;504;0;0" keyTimes="0.0000;0.1333;0.3167;0.3333;1.0000"/></rect></clipPath><text x="492" y="34" text-anchor="middle" fill="#7F77DD" clip-path="url(#type0)">AI Engineer · Agentic Systems · LLMs in Production</text>
+<clipPath id="type1"><rect x="346" y="14" height="28" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;293;293;0;0" keyTimes="0.0000;0.3333;0.4667;0.6500;0.6667;1.0000"/></rect></clipPath><text x="492" y="34" text-anchor="middle" fill="#7F77DD" clip-path="url(#type1)">Building systems that think.</text>
+<clipPath id="type2"><rect x="288" y="14" height="28" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;408;408;0" keyTimes="0.0000;0.6667;0.8000;0.9833;1.0000"/></rect></clipPath><text x="492" y="34" text-anchor="middle" fill="#7F77DD" clip-path="url(#type2)">Multi-agent | RAG | MCP Protocol | GenAI</text>
+</svg>

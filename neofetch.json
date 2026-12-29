@@ -1,0 +1,100 @@
+{
+  "removeBackground": true,
+  "coloredImage": true,
+  "sections": [
+    {
+      "title": "{{username}}@github",
+      "fields": [
+        {
+          "key": "Name",
+          "value": "Samuel Jayasingh, AI Engineer"
+        },
+        {
+          "key": "Location",
+          "value": "Chennai, India"
+        },
+        {
+          "key": "Certified",
+          "value": "Claude Certified Architect (CCA-F)"
+        },
+        {
+          "key": "Uptime",
+          "value": "{{uptime}}"
+        },
+        {
+          "key": "Company",
+          "value": "Spritle Software"
+        }
+      ]
+    },
+    {
+      "fields": [
+        {
+          "key": "Languages",
+          "value": "Python, C++, SQL, TypeScript, JavaScript"
+        },
+        {
+          "key": "AI/ML",
+          "value": "PyTorch, TensorFlow, HF, Scikit-learn"
+        },
+        {
+          "key": "LLM",
+          "value": "RAG, LoRA, GRPO, LangChain, ChromaDB"
+        },
+        {
+          "key": "Agents",
+          "value": "MCP, Claude SDK, Google ADK, Agno"
+        },
+        {
+          "key": "Backend",
+          "value": "FastAPI, Node.js, React, Next.js, Astro"
+        },
+        {
+          "key": "Data",
+          "value": "PostgreSQL, MongoDB, Redis, Airflow, MLflow"
+        },
+        {
+          "key": "DevOps",
+          "value": "Docker, GitHub Actions, GCP, AWS, Hetzner"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "title": "- GitHub Stats",
+    "rows": [
+      {
+        "left": {
+          "key": "Repos",
+          "value": "{{repos}}"
+        },
+        "right": {
+          "key": "Stars",
+          "value": "{{stars}}"
+        }
+      },
+      {
+        "left": {
+          "key": "Following",
+          "value": "{{following}}"
+        },
+        "right": {
+          "key": "Followers",
+          "value": "{{followers}}"
+        }
+      },
+      {
+        "left": {
+          "key": "Commits",
+          "value": "{{commits}}"
+        },
+        "right": {
+          "key": "Forks",
+          "value": "{{forks}}"
+        }
+      }
+    ]
+  },
+  "imageScale": 1.21,
+  "imageOffsetY": -5
+}
