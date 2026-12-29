@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="195" viewBox="0 0 390 195" font-family="Consolas,Monaco,monospace" font-size="12">
+<rect width="390" height="195" rx="10" fill="#161b22"/>
+<text x="12" y="42" fill="#c9d1d9" xml:space="preserve" style="white-space:pre" textLength="366" lengthAdjust="spacingAndGlyphs">Python     96 hrs 30 mins  ██████░░░░░░░░░ 40.97 %</text>
+<text x="12" y="72" fill="#c9d1d9" xml:space="preserve" style="white-space:pre" textLength="366" lengthAdjust="spacingAndGlyphs">TypeScript 23 hrs 40 mins  █▒░░░░░░░░░░░░░ 10.05 %</text>
+<text x="12" y="102" fill="#c9d1d9" xml:space="preserve" style="white-space:pre" textLength="366" lengthAdjust="spacingAndGlyphs">Markdown   20 hrs 41 mins  █░░░░░░░░░░░░░░ 08.78 %</text>
+<text x="12" y="132" fill="#c9d1d9" xml:space="preserve" style="white-space:pre" textLength="366" lengthAdjust="spacingAndGlyphs">HTML       17 hrs 10 mins  █░░░░░░░░░░░░░░ 07.29 %</text>
+<text x="12" y="162" fill="#c9d1d9" xml:space="preserve" style="white-space:pre" textLength="366" lengthAdjust="spacingAndGlyphs">Other      15 hrs 21 mins  ▓░░░░░░░░░░░░░░ 06.52 %</text>
+</svg>

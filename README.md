@@ -12,27 +12,15 @@
 
 </div>
 
-<!--START_SECTION:waka-->
+<p align="center"><code>&gt; ./space-shooter</code></p>
 
-```txt
-Python                     96 hrs 30 mins        ██████████▒░░░░░░░░░░░░░░   40.97 %
-TypeScript                 23 hrs 40 mins        ██▓░░░░░░░░░░░░░░░░░░░░░░   10.05 %
-Markdown                   20 hrs 41 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   08.78 %
-HTML                       17 hrs 10 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   07.29 %
-Other                      15 hrs 21 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.52 %
-```
+<p align="center"><img src="game.gif" width="100%" alt="Space Shooter" /></p>
 
-<!--END_SECTION:waka-->
+<p align="center"><code>&gt; tail -f ~/.wakatime/coding.log &amp;&amp; fortune | cowsay</code></p>
 
-<table>
-<tr>
-<td width="50%" align="center"><code>&gt; ./space-shooter</code></td>
-<td width="50%" align="center"><code>&gt; fortune | cowsay</code></td>
-</tr>
-<tr>
-<td align="center"><img src="game.gif" width="100%" alt="Space Shooter" /></td>
-<td align="center"><img src="https://readme-jokes.vercel.app/api?bgColor=%230d1117&borderColor=%230d1117&qColor=%237f77dd&aColor=%235dcaa5&textColor=%23c9d1d9&codeColor=%23d4537e" width="100%" alt="Jokes Card" /></td>
-</tr>
-</table>
+<p align="center">
+  <img src="waka.svg" width="49%" height="200" alt="WakaTime: most used languages" />
+  <img src="https://readme-jokes.vercel.app/api?bgColor=%230d1117&borderColor=%230d1117&qColor=%237f77dd&aColor=%235dcaa5&textColor=%23c9d1d9&codeColor=%23d4537e" width="49%" height="200" alt="Jokes Card" />
+</p>
 
 <p align="center"><sub><code>0 days since last production incident &nbsp;·&nbsp; Chennai, India</code></sub></p>

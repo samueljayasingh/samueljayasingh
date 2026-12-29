@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: '0 0 * * *'
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   update-readme:
     runs-on: ubuntu-latest
@@ -14,4 +16,15 @@ jobs:
           SHOW_TOTAL_CODE_TIME: true
           SHOW_LINES_OF_CODE: true
           BLOCKS: ░▒▓█
-          
+          TARGET_PATH: waka.md
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Draw WakaTime card
+        run: |
+          python3 scripts/waka.py waka.md waka.svg
+          git add waka.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Update WakaTime card"
+          git pull --rebase
+          git push
