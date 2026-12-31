@@ -47,7 +47,7 @@ text, tspan { white-space: pre; }
 <tspan x="390" y="50" class="cc">. </tspan><tspan class="key">Name</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">Samuel Jayasingh, AI Engineer</tspan>
 <tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Location</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">Chennai, India</tspan>
 <tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Certified</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Claude Certified Architect (CCA-F)</tspan>
-<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">5 years, 9 months, 24 days</tspan>
+<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">5 years, 9 months, 25 days</tspan>
 <tspan x="390" y="130" class="cc">. </tspan><tspan class="key">Company</tspan>:<tspan class="cc"> ................................ </tspan><tspan class="value">Spritle Software</tspan>
 <tspan x="390" y="150" class="cc">. </tspan>
 <tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Languages</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">Python, C++, SQL, TypeScript, JavaScript</tspan>
@@ -63,9 +63,9 @@ text, tspan { white-space: pre; }
 <tspan x="390" y="370" class="cc">. </tspan><tspan class="key">Hobbies.Hardware</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">NVIDIA Isaac, ROS2, Headphones</tspan>
 <tspan x="390" y="390" class="cc">. </tspan>
 <tspan x="390" y="410">- GitHub Stats</tspan><tspan> -—————————————————————————————————————————-—-</tspan>
-<tspan x="390" y="430" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">19</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">53</tspan>
+<tspan x="390" y="430" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">18</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">51</tspan>
 <tspan x="390" y="450" class="cc">. </tspan><tspan class="key">Following</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">3</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">32</tspan>
-<tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">950</tspan> | <tspan class="key">Forks</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">7</tspan>
+<tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">900</tspan> | <tspan class="key">Forks</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">7</tspan>
 </text>
 </g>
 <clipPath id="type0"><rect x="240" y="14" height="28" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;504;504;0;0" keyTimes="0.0000;0.1333;0.3167;0.3333;1.0000"/></rect></clipPath><text x="492" y="34" text-anchor="middle" fill="#7F77DD" clip-path="url(#type0)">AI Engineer · Agentic Systems · LLMs in Production</text>
