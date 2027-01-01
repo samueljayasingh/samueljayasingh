@@ -47,7 +47,7 @@ text, tspan { white-space: pre; }
 <tspan x="390" y="50" class="cc">. </tspan><tspan class="key">Name</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">Samuel Jayasingh, AI Engineer</tspan>
 <tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Location</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">Chennai, India</tspan>
 <tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Certified</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Claude Certified Architect (CCA-F)</tspan>
-<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">5 years, 9 months, 25 days</tspan>
+<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">5 years, 9 months, 26 days</tspan>
 <tspan x="390" y="130" class="cc">. </tspan><tspan class="key">Company</tspan>:<tspan class="cc"> ................................ </tspan><tspan class="value">Spritle Software</tspan>
 <tspan x="390" y="150" class="cc">. </tspan>
 <tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Languages</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">Python, C++, SQL, TypeScript, JavaScript</tspan>
